@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VALORANT - MY GAME PROFILE</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #101014;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #19191f;
+            padding: 25px;
+            text-align: center;
+            border-bottom: 3px solid #ff4655;
+        }
+
+        header h1 {
+            color: #ff4655;
+            font-size: 38px;
+            margin: 0;
+            letter-spacing: 3px;
+        }
+
+        header p {
+            color: #cccccc;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        section {
+            background: #1c1c24;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #ff4655;
+        }
+
+        h2 {
+            color: #ff4655;
+        }
+
+        .agent-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .agent {
+            background: #292933;
+            padding: 15px 25px;
+            border-radius: 8px;
+        }
+
+        button {
+            background: #ff4655;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #d93645;
+        }
+
+        #profile {
+            display: none;
+            margin-top: 20px;
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #888888;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>VALORANT</h1>
+        <p>MY GAME PROFILE</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>ABOUT VALORANT</h2>
+            <p>
+                VALORANTは、5対5で戦うタクティカルFPSゲームです。
+                エージェントごとの特殊能力と、正確な射撃が勝利の鍵になります。
+            </p>
+        </section>
+
+        <section>
+            <h2>FAVORITE AGENTS</h2>
+            <div class="agent-list">
+                <div class="agent">Jett</div>
+                <div class="agent">Reyna</div>
+                <div class="agent">Raze</div>
+                <div class="agent">Omen</div>
+                <div class="agent">Sova</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>MY PLAY STYLE</h2>
+            <p>
+                主にデュエリストを使用。
+                エイムとゲーム理解力を磨きながら、
+                さまざまなエージェントを使いこなすことを目標にしています。
+            </p>
+        </section>
+
+        <section>
+            <h2>MY PROFILE</h2>
+            <p>ボタンを押すとプロフィールが表示されます。</p>
+
+            <button onclick="showProfile()">プロフィールを見る</button>
+
+            <div id="profile">
+                <p>好きなゲーム：VALORANT</p>
+                <p>好きなロール：デュエリスト</p>
+                <p>目標：もっと上手くなること！</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>MY VALORANT WEBSITE</p>
+    </footer>
+
+    <script>
+        function showProfile() {
+            const profile = document.getElementById("profile");
+
+            if (profile.style.display === "block") {
+                profile.style.display = "none";
+            } else {
+                profile.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>
